@@ -7,7 +7,7 @@ const skillCategories = [
       "TypeScript",
       "Next.js",
       "Tailwind CSS",
-      "Vue.js",
+      "Angular",
       "SASS",
     ],
   },
@@ -16,9 +16,9 @@ const skillCategories = [
     icon: "⚙️",
     skills: [
       "Node.js",
-      "Python",
+      "Java",
       "Express",
-      "FastAPI",
+      "Springboot",
       "PostgreSQL",
       "MongoDB",
     ],
@@ -31,7 +31,7 @@ const skillCategories = [
   {
     title: "Tools",
     icon: "🛠️",
-    skills: ["Git", "VSCode", "Figma", "Postman", "Jest", "Webpack"],
+    skills: ["Git", "VSCode", "Figma", "Postman", "Tibco", "Webpack"],
   },
 ];
 

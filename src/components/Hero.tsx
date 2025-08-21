@@ -65,7 +65,7 @@ export const Hero = () => {
         {/* Social Links */}
         <div className="flex justify-center gap-6 mb-12">
           <a
-            href="https://github.com"
+            href="https://github.com/mogere"
             target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"
@@ -73,7 +73,7 @@ export const Hero = () => {
             <Github size={24} />
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://linkedin.com/in/philip-n-741a6668"
             target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"

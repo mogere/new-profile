@@ -5,38 +5,29 @@ const projects = [
   {
     title: "E-Commerce Platform",
     description:
-      "Full-stack e-commerce solution with React, Node.js, and Stripe integration. Features include user authentication, product management, and real-time inventory tracking.",
-    tech: ["React", "Node.js", "MongoDB", "Stripe", "Tailwind CSS"],
-    github: "https://github.com",
-    demo: "https://demo.com",
+      "Full-stack e-commerce solution with React, Firebase. Features include user authentication, product management, and real-time inventory tracking.",
+    tech: ["React", "Firebase", "SASS"],
+    github: "https://github.com/mogere/ecommerce-site",
+    demo: "",
     featured: true,
   },
   {
-    title: "Task Management API",
+    title: "Mercan AutoSpares",
     description:
-      "RESTful API built with FastAPI and PostgreSQL. Includes JWT authentication, real-time updates via WebSockets, and comprehensive documentation.",
-    tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "Docker"],
-    github: "https://github.com",
-    demo: "https://demo.com",
+      "A car parts e-commerce platform built with NextJs and PostgreSQL. Features include user authentication, product management, and real-time inventory tracking.",
+    tech: ["Next.js", "PostgreSQL", "Redis", "Docker"],
+    github: "https://github.com/mogere/mercan",
+    demo: "",
     featured: false,
   },
   {
-    title: "Real-time Chat App",
+    title: "Member Authentication",
     description:
-      "Modern chat application with real-time messaging, file sharing, and user presence indicators. Built with React and Socket.io.",
-    tech: ["React", "Socket.io", "Express", "MongoDB", "Cloudinary"],
-    github: "https://github.com",
+      "Secure member authentication API using Springboot and Postgresql. Features JWT authentication, password hashing, and role-based access control.",
+    tech: ["Springboot", "Postgresql", "JWT", "Docker"],
+    github: "https://github.com/mogere/MemberAuthentication",
     demo: "https://demo.com",
     featured: true,
-  },
-  {
-    title: "Data Analytics Dashboard",
-    description:
-      "Interactive dashboard for data visualization and analytics. Features custom charts, real-time data updates, and export functionality.",
-    tech: ["Vue.js", "D3.js", "Python", "Flask", "PostgreSQL"],
-    github: "https://github.com",
-    demo: "https://demo.com",
-    featured: false,
   },
 ];
 

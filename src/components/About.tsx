@@ -16,9 +16,10 @@ export const About = () => {
                 problems into simple, beautiful, and intuitive solutions.
               </p>
               <p>
-                My journey started with curiosity about how websites work, which
-                led me to dive deep into both frontend and backend technologies.
-                I believe in writing clean, maintainable code and creating
+                My journey started with curiosity about how mobile applications
+                can be used to automate everything, which led me to dive deep
+                into both frontend and backend technologies. I believe in
+                writing clean, maintainable code and assisting to create
                 exceptional user experiences.
               </p>
               <p>
